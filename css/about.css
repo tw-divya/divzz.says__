@@ -1,1 +1,110 @@
+/* =========================================================
+   Divya Poetry: About page styles
+   Loads AFTER css/style.css and reuses its variables, header,
+   hero card, film strip, letter, buttons and footer.
+   1 Reveal | 2 Hero | 3 Portrait | 4 Quote | 5 Instagram
+   6 Experience | 7 Closing | 8 Wider screens
+   ========================================================= */
 
+/* 1. REVEAL ----------------------------------------------
+   Content is only hidden once about.js has added "reveal-ready",
+   so if JavaScript fails everything stays visible. */
+.reveal { transition: opacity 1.1s cubic-bezier(0.2, 0.7, 0.2, 1), transform 1.1s cubic-bezier(0.2, 0.7, 0.2, 1); transition-delay: var(--d, 0s); }
+.reveal-ready .reveal:not(.is-in) { opacity: 0; transform: translateY(1.25rem); }
+
+.placeholder { padding: 0.1rem 0.4rem; font-style: italic; background: rgba(196, 154, 82, 0.2); border: 1px dashed var(--accent); }
+.kicker { margin-bottom: 0.25rem; font-family: var(--hand); font-size: 1.1rem; color: var(--muted); }
+
+/* 2. HERO ------------------------------------------------ */
+.hero__intro { max-width: 34rem; margin: 0 auto; }
+.hero__intro p { margin-bottom: 1rem; color: var(--muted); }
+.hero__intro .lede { font-size: clamp(1.3rem, 4vw, 1.75rem); font-style: italic; line-height: 1.5; color: var(--text); }
+.hero__intro p:last-child { margin-bottom: 0; }
+
+/* 3. PORTRAIT -------------------------------------------- */
+.about-intro { display: grid; gap: 3rem; align-items: center; justify-items: center; }
+.about-film { transform: translateY(var(--py, 0px)); will-change: transform; }
+.about-film .film { width: min(16.5rem, 80vw); }
+/* Aged-photograph treatment: fine grain and a soft vignette over the portrait */
+.about-film .film__frame--photo { position: relative; }
+.about-film .film__frame--photo::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; mix-blend-mode: multiply;
+  background:
+    repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.05) 0 1px, transparent 1px 3px),
+    radial-gradient(ellipse at 50% 45%, transparent 55%, rgba(60, 35, 10, 0.32));
+}
+.about-intro__text { max-width: 30rem; text-align: center; }
+.about-intro__text h2 { margin-bottom: 0.25rem; }
+.role { font-family: var(--hand); font-size: 1.2rem; color: var(--muted); }
+
+/* 4. QUOTE ----------------------------------------------- */
+.letter--about { max-width: 30rem; margin: 2rem auto 0; text-align: left; }
+
+/* 5. INSTAGRAM ARCHIVE ----------------------------------- */
+.board {
+  position: relative; max-width: 54rem; margin: 2rem auto 0; padding: clamp(1.5rem, 4vw, 2.75rem);
+  color: var(--sheet-ink); background: var(--sheet);
+  border: 1px solid var(--sheet-edge); box-shadow: 0 16px 30px -18px var(--shadow), inset 0 0 50px var(--sheet-edge);
+}
+.board::before { content: ""; position: absolute; inset: 0.5rem; border: 1px solid var(--rule); pointer-events: none; }
+.board__head { padding-bottom: 1rem; border-bottom: 3px double var(--rule); text-align: center; }
+.board__label { display: flex; align-items: center; justify-content: center; gap: 0.5rem; margin-bottom: 0.25rem; font-family: var(--type); font-size: 0.85rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--sheet-accent); }
+.board__label svg { width: 1.2rem; height: 1.2rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linejoin: round; }
+.board__handle { margin: 0; font-size: clamp(1.6rem, 7vw, 2.75rem); font-style: italic; line-height: 1.2; overflow-wrap: anywhere; }
+
+.board__totals { display: grid; grid-template-columns: 1fr 1fr; margin: 0; padding: 1.25rem 0; border-bottom: 1px solid var(--rule); text-align: center; }
+.board__totals div + div { border-left: 1px solid var(--rule); }
+.board__totals dt { font-family: var(--type); font-size: 0.8rem; letter-spacing: 0.14em; text-transform: uppercase; }
+.board__totals dd { margin: 0; font-size: clamp(2.4rem, 9vw, 3.75rem); font-weight: 700; line-height: 1.2; color: var(--sheet-accent); font-variant-numeric: tabular-nums; }
+
+.board__sub { margin: 1.25rem 0 0.75rem; font-family: var(--type); font-size: 0.85rem; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; text-align: center; color: var(--sheet-ink); }
+.views { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; margin: 0; padding: 0; list-style: none; }
+.views li { display: flex; flex-direction: column; align-items: center; padding: 0.75rem 0.5rem; text-align: center; border: 1px solid var(--rule); }
+.view__no { font-family: var(--type); font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.8; }
+.view__num { font-size: clamp(1.75rem, 6vw, 2.25rem); font-weight: 700; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.view__label { font-family: var(--hand); font-size: 0.95rem; opacity: 0.85; }
+
+.board__note { margin: 1.25rem 0 0; text-align: center; font-size: 0.9rem; font-style: italic; opacity: 0.85; }
+.board__cta { margin: 1.25rem 0 0; text-align: center; }
+
+/* 6. EXPERIENCE ------------------------------------------ */
+.dossier {
+  position: relative; max-width: 40rem; margin: 2rem auto 0; padding: clamp(1.75rem, 4vw, 2.5rem);
+  color: var(--sheet-ink); font-family: var(--type); background: var(--sheet);
+  border: 1px solid var(--sheet-edge); box-shadow: 0 16px 30px -18px var(--shadow), inset 0 0 40px var(--sheet-edge);
+}
+.dossier::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 5px; background: linear-gradient(90deg, #2B1D18 50%, var(--burgundy) 50%); }
+.dossier__label { margin: 0 0 1.25rem; padding-bottom: 0.6rem; font-size: 0.85rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--sheet-accent); border-bottom: 3px double var(--rule); }
+.dossier__body { display: flex; flex-direction: column; align-items: center; gap: 1.5rem; text-align: center; }
+.logo-frame { flex: none; width: 7.5rem; padding: 0.6rem; background: #FBF5E9; border: 1px solid var(--rule); box-shadow: 0 6px 12px -8px var(--shadow); }
+.logo-frame img { width: 100%; height: auto; }
+.logo-frame.is-missing { aspect-ratio: 1; padding: 0.5rem; font-size: 0.75rem; }
+.dossier__text h3 { margin-bottom: 0.25rem; font-family: var(--type); font-size: clamp(1.2rem, 4.5vw, 1.5rem); color: var(--sheet-accent); }
+.dossier__org { margin-bottom: 0.25rem; font-size: 1.15rem; font-weight: 700; }
+.dossier__years { margin-bottom: 0.75rem; font-size: 0.95rem; }
+.dossier__text p { margin: 0 0 0.75rem; font-size: 1rem; line-height: 1.7; }
+.dossier__text p:last-child { margin: 0; font-size: 1rem; line-height: 1.7; }
+
+/* 7. CLOSING --------------------------------------------- */
+.closing h2 { color: #FBF5E9; }
+.closing p { max-width: 36rem; margin-inline: auto; }
+.closing__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; margin-top: 2rem; }
+.closing__links .btn { min-width: 11rem; }
+
+/* 8. WIDER SCREENS --------------------------------------- */
+@media (min-width: 480px) {
+  .views { grid-template-columns: repeat(4, 1fr); }
+}
+@media (min-width: 600px) {
+  .dossier__body { flex-direction: row; align-items: flex-start; text-align: left; gap: 2rem; }
+  .logo-frame { width: 8.5rem; }
+}
+@media (min-width: 900px) {
+  .about-intro { grid-template-columns: auto 1fr; gap: 5rem; }
+  .about-intro__text { text-align: left; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal, .reveal-ready .reveal:not(.is-in) { opacity: 1; transform: none; transition: none; }
+  .about-film { transform: none; }
+}
