@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jazbaat-e-Pyaar by Divya Chawla | Divya Poetry</title>
+  <meta name="description" content="Discover Jazbaat-e-Pyaar, a poetry collection by Divya Chawla. Explore the book and find your copy through its official BookLeaf store page.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Jazbaat-e-Pyaar by Divya Chawla | Divya Poetry">
+  <meta property="og:description" content="Discover Jazbaat-e-Pyaar, a poetry collection by Divya Chawla. Explore the book and find your copy through its official BookLeaf store page.">
+  <meta property="og:site_name" content="Divya Poetry">
+  <link rel="icon" href="data:,">
+
+  <!-- Same pre-paint theme script as every other page: no flash of the wrong theme. -->
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      d.classList.add('js');
+      try { t = localStorage.getItem('divya-theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      d.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600;700&display=swap">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/books.css">
+  <!-- script.js (shared): lamp theme switch, mobile menu, footer year. books.js: only the Books-page extras. -->
+  <script src="js/script.js" defer></script>
+  <script src="js/books.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- HEADER AND NAVIGATION (identical to the other pages) -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="brand__name">Divya Poetry</span>
+        <span class="brand__sub">a poet’s journal</span>
+      </a>
+
+      <div class="header-tools">
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-controls="siteNav" aria-expanded="false" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+
+        <button class="lamp" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Click the lamp to switch between light and dark">
+          <span class="lamp__halo" aria-hidden="true"></span>
+          <svg viewBox="0 0 40 58" aria-hidden="true" focusable="false">
+            <path class="lamp__metal" d="M20 0v9"/>
+            <path class="lamp__metal lamp__fill" d="M11 15 20 8l9 7z"/>
+            <rect class="lamp__glass" x="11" y="15" width="18" height="26" rx="3"/>
+            <path class="lamp__metal" d="M20 15v26M11 28h18"/>
+            <ellipse class="lamp__flame" cx="20" cy="29" rx="4.5" ry="7.5"/>
+            <path class="lamp__metal lamp__fill" d="M9 41h22l-3 6H12z"/>
+            <path class="lamp__metal lamp__fill" d="M17 47h6v8h-6z"/>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="poems.html">Poems</a></li>
+          <li><a href="books.html" aria-current="page">Books</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. CINEMATIC BOOK REVEAL -->
+    <section class="b-hero" aria-labelledby="books-title">
+      <div class="b-hero__stage" id="heroStage">
+        <div class="b-hero__light" aria-hidden="true"></div>
+        <div class="wrap b-hero__grid">
+
+          <div class="book-scene b-hero__book">
+            <div class="book" id="heroBook">
+              <span class="book__body">
+                <span class="book__face book__front"><img src="assets/book-cover.png" width="1283" height="2048" alt="Cover of the book Jazbaat-e-Pyaar (जज़्बात-ए-प्यार), written by Divya Chawla: deep crimson with gold botanical drawings and an hourglass"></span>
+                <span class="book__face book__spine" aria-hidden="true"><span class="spine__title">Jazbaat-e-Pyaar</span><span class="spine__author">Divya Chawla</span></span>
+                <span class="book__face book__edge" aria-hidden="true"></span>
+                <span class="book__face book__top" aria-hidden="true"></span>
+                <span class="book__face book__bottom" aria-hidden="true"></span>
+                <span class="book__face book__back" aria-hidden="true"></span>
+              </span>
+            </div>
+            <div class="book__shadow" aria-hidden="true"></div>
+          </div>
+
+          <div class="b-hero__text">
+            <p class="b-hero__kicker" lang="hi">जज़्बात-ए-प्यार</p>
+            <h1 id="books-title">A Literary Collection</h1>
+            <div class="orn" aria-hidden="true"><i></i></div>
+            <!-- EDITABLE COPY -->
+            <p class="b-hero__lede">Some feelings deserve more than a place in memory.</p>
+            <p class="b-hero__by">Jazbaat-e-Pyaar · written by Divya Chawla</p>
+            <p class="b-hero__actions">
+              <a class="btn btn--gold" href="https://store.bookleafpub.com/products/9789378708633" target="_blank" rel="noopener noreferrer">Get Your Copy<span class="sr-only"> (opens the BookLeaf store in a new tab)</span></a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. INTRODUCING THE BOOK -->
+    <section class="section" aria-labelledby="intro-title">
+      <div class="wrap">
+        <div class="titlepage b-reveal">
+          <p class="titlepage__label">The collection</p>
+          <h2 id="intro-title" class="titlepage__title">Jazbaat-e-Pyaar</h2>
+          <p class="titlepage__hindi" lang="hi">जज़्बात-ए-प्यार</p>
+          <div class="orn" aria-hidden="true"><i></i></div>
+          <!-- EDITABLE COPY: placeholder line, replace whenever you like. -->
+          <p class="titlepage__copy">An expression of emotions that words often struggle to contain.</p>
+          <p class="titlepage__by">Written by <strong>Divya Chawla</strong></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. THE BOOK: click the cover to see its title page -->
+    <section class="section" id="book" aria-labelledby="book-title">
+      <div class="wrap center">
+        <h2 id="book-title">A Closer Look</h2>
+        <p class="b-sub">Turn it in the light.</p>
+
+        <div class="tome-wrap">
+          <div class="book tome" id="tome">
+            <span class="book__body">
+              <span class="book__face book__back" aria-hidden="true"></span>
+              <span class="book__face book__spine" aria-hidden="true"><span class="spine__title">Jazbaat-e-Pyaar</span><span class="spine__author">Divya Chawla</span></span>
+              <span class="book__face book__edge" aria-hidden="true"></span>
+              <span class="book__face book__top" aria-hidden="true"></span>
+              <span class="book__face book__bottom" aria-hidden="true"></span>
+              <span class="book__face book__front">
+                <img src="assets/book-cover.png" width="1283" height="2048" alt="Cover of Jazbaat-e-Pyaar by Divya Chawla">
+                <button class="tome__open" id="tomeOpen" type="button" aria-expanded="false" aria-controls="tomeTitle" aria-label="Show the title page"></button>
+              </span>
+              <!-- The one interior page. It fades in over the cover and is hidden again by the close button. -->
+              <span class="book__face tome__title" id="tomeTitle">
+                <span class="tome__sheet page">
+                  <span class="page__in">
+                    <span class="pg-hi" lang="hi">जज़्बात-ए-प्यार</span>
+                    <span class="pg-orn" aria-hidden="true"><i></i></span>
+                    <span class="pg-by">Written by Divya Chawla</span>
+                  </span>
+                </span>
+                <button class="tome__back" id="tomeBack" type="button" tabindex="-1" aria-label="Back to the cover">
+                  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>
+                </button>
+              </span>
+            </span>
+          </div>
+          <div class="book__shadow tome__shadow" aria-hidden="true"></div>
+        </div>
+
+        <p class="b-hint js-only" id="tomeHint">Tap or click the cover to see its title page.</p>
+        <p class="sr-only" id="tomeSay" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- 4. A NOTE FROM THE AUTHOR: a short letter, fully visible -->
+    <section class="section" id="note" aria-labelledby="note-title">
+      <div class="wrap">
+        <h2 id="note-title" class="center">A Note From The Author</h2>
+
+        <article class="note b-reveal">
+          <svg class="note__sprig" viewBox="0 0 60 60" aria-hidden="true" focusable="false">
+            <path d="M8 54C16 38 30 22 52 8M22 40c-8-2-12-8-12-14 8 0 13 5 12 14zM32 30c-6-4-8-11-6-17 8 2 11 9 6 17zM42 19c-2-6 0-12 5-15 3 7 1 12-5 15z"/>
+          </svg>
+          <!-- THE APPROVED SHORT NOTE: do not rewrite without Divya's permission. -->
+          <p class="note__greet">Dear Reader,</p>
+          <p>I hope these pages remind you that life is beautiful in more ways than happiness alone.</p>
+          <p>There is poetry in the laughter, the longing, the solitude, the uncertainty and even in beginning again.</p>
+          <p>Don't spend your life waiting for the perfect moment to feel alive. Romanticise the ordinary, embrace the imperfect and find beauty in the feeling you're living right now.</p>
+          <p>After all, the joy is in being.</p>
+          <div class="orn" aria-hidden="true"><i></i></div>
+          <p class="note__love">With love,</p>
+          <p class="note__name">Divya Chawla</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. PURCHASE -->
+    <section class="section cta b-buy" aria-labelledby="buy-title">
+      <div class="wrap b-buy__grid">
+        <div class="book-scene b-buy__book">
+          <div class="book book--mini" aria-hidden="true">
+            <span class="book__body">
+              <span class="book__face book__front"><img src="assets/book-cover.png" width="1283" height="2048" alt="" loading="lazy"></span>
+              <span class="book__face book__spine"><span class="spine__title">Jazbaat-e-Pyaar</span><span class="spine__author">Divya Chawla</span></span>
+              <span class="book__face book__edge"></span>
+              <span class="book__face book__top"></span>
+              <span class="book__face book__bottom"></span>
+              <span class="book__face book__back"></span>
+            </span>
+          </div>
+          <div class="book__shadow" aria-hidden="true"></div>
+        </div>
+
+        <div class="b-buy__text">
+          <h2 id="buy-title">Let These Words Find You.</h2>
+          <div class="orn" aria-hidden="true"><i></i></div>
+          <!-- EDITABLE COPY -->
+          <p>Take a piece of this poetry world with you.</p>
+          <p class="cta__action"><a class="btn btn--gold btn--buy" href="https://store.bookleafpub.com/products/9789378708633" target="_blank" rel="noopener noreferrer">Get Your Copy<span class="sr-only"> (opens the BookLeaf store in a new tab)</span></a></p>
+          <p class="b-buy__note">Opens the official BookLeaf store page.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (identical to the other pages) -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-mark" aria-hidden="true"></div>
+      <p class="footer-id">Divya Poetry <span>a poet’s journal</span></p>
+      <nav class="footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="poems.html">Poems</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p>© <span id="year">2026</span> Divya. All poems and writing on this site belong to their author.</p>
+    </div>
+  </footer>
+</body>
+</html>

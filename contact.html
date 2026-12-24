@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Divya Chawla | Divya Poetry</title>
+  <meta name="description" content="Get in touch with Divya Chawla. Share your thoughts, questions and appreciation through the Divya Poetry correspondence page.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact Divya Chawla | Divya Poetry">
+  <meta property="og:description" content="Get in touch with Divya Chawla. Share your thoughts, questions and appreciation through the Divya Poetry correspondence page.">
+  <meta property="og:site_name" content="Divya Poetry">
+  <link rel="icon" href="data:,">
+
+  <!-- Same pre-paint theme script as every other page: no flash of the wrong theme. -->
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      d.classList.add('js');
+      try { t = localStorage.getItem('divya-theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      d.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Devanagari:wght@400;600;700&display=swap">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <!-- script.js (shared): lamp theme switch, mobile menu, footer year. contact.js: only the Contact-page extras. -->
+  <script src="js/script.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- HEADER AND NAVIGATION (identical to the other pages) -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="brand__name">Divya Poetry</span>
+        <span class="brand__sub">a poet’s journal</span>
+      </a>
+
+      <div class="header-tools">
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-controls="siteNav" aria-expanded="false" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+
+        <button class="lamp" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Click the lamp to switch between light and dark">
+          <span class="lamp__halo" aria-hidden="true"></span>
+          <svg viewBox="0 0 40 58" aria-hidden="true" focusable="false">
+            <path class="lamp__metal" d="M20 0v9"/>
+            <path class="lamp__metal lamp__fill" d="M11 15 20 8l9 7z"/>
+            <rect class="lamp__glass" x="11" y="15" width="18" height="26" rx="3"/>
+            <path class="lamp__metal" d="M20 15v26M11 28h18"/>
+            <ellipse class="lamp__flame" cx="20" cy="29" rx="4.5" ry="7.5"/>
+            <path class="lamp__metal lamp__fill" d="M9 41h22l-3 6H12z"/>
+            <path class="lamp__metal lamp__fill" d="M17 47h6v8h-6z"/>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="poems.html">Poems</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. HERO -->
+    <section class="hero c-hero" aria-labelledby="contact-title">
+      <div class="wrap">
+        <div class="hero__card">
+          <p class="hero__byline">Contact</p>
+          <h1 id="contact-title">Every Letter Begins Somewhere.</h1>
+          <div class="orn" aria-hidden="true"><i></i></div>
+          <!-- EDITABLE COPY -->
+          <p class="c-hero__lede">Have something on your mind? I'd love to hear from you.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. A LETTER TO DIVYA: the ordinary contact form -->
+    <section class="section" aria-labelledby="letter-title">
+      <div class="wrap c-grid">
+        <div class="c-side">
+          <p class="c-kicker">Correspondence</p>
+          <h2 id="letter-title">A Letter to Divya</h2>
+          <div class="c-rule" aria-hidden="true"></div>
+          <!-- EDITABLE COPY -->
+          <p>Whether you have a thought to share, a question to ask, or simply wish to say hello, this space is open to you.</p>
+        </div>
+
+        <form class="c-form" id="contactForm" action="#" method="post" novalidate aria-labelledby="letter-title">
+          <div class="field">
+            <label for="c-name">Your Name</label>
+            <input id="c-name" name="name" type="text" autocomplete="name" required data-msg-required="Please tell me your name." aria-describedby="e-c-name">
+            <p class="field__err" id="e-c-name" hidden></p>
+          </div>
+          <div class="field">
+            <label for="c-email">Your Email Address</label>
+            <input id="c-email" name="email" type="email" autocomplete="email" inputmode="email" required data-msg-required="Please add your email address so I can reply." data-msg-invalid="That email address does not look right. It should look like name@example.com." aria-describedby="e-c-email">
+            <p class="field__err" id="e-c-email" hidden></p>
+          </div>
+          <div class="field">
+            <label for="c-subject">Subject <span class="field__opt">(optional)</span></label>
+            <input id="c-subject" name="subject" type="text" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="c-message">Your Message</label>
+            <textarea id="c-message" name="message" rows="8" required data-msg-required="Please write a few words before sending." aria-describedby="e-c-message"></textarea>
+            <p class="field__err" id="e-c-message" hidden></p>
+          </div>
+          <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="c-act"><button class="btn" type="submit">Send My Letter</button></p>
+          <div class="form-status" id="contactStatus" role="status" aria-live="polite" hidden></div>
+          <noscript><p class="form-status">Sending a message needs JavaScript. Please turn it on.</p></noscript>
+        </form>
+      </div>
+    </section>
+
+    <!-- 3. CUSTOM POETRY: a separate request, visually distinct -->
+    <section class="section cta poem" aria-labelledby="poem-title">
+      <div class="wrap">
+        <div class="poem__head">
+          <p class="c-kicker">Written for you</p>
+          <h2 id="poem-title">Perhaps, A Poem for You.</h2>
+          <!-- EDITABLE COPY -->
+          <p>Some feelings are difficult to put into words. Tell me what you're feeling, what you're remembering, or what you cannot quite explain. Perhaps I'll turn it into a poem written just for you.</p>
+        </div>
+
+        <form class="poem__form" id="poemForm" action="#" method="post" novalidate aria-labelledby="poem-title">
+          <div class="poem__row">
+            <div class="field">
+              <label for="p-name">Your Name <span class="field__opt">(optional)</span></label>
+              <input id="p-name" name="name" type="text" autocomplete="name">
+            </div>
+            <div class="field">
+              <label for="p-email">Your Email Address</label>
+              <input id="p-email" name="email" type="email" autocomplete="email" inputmode="email" required data-msg-required="Please add your email address so I can respond." data-msg-invalid="That email address does not look right. It should look like name@example.com." aria-describedby="e-p-email">
+              <p class="field__err" id="e-p-email" hidden></p>
+            </div>
+          </div>
+          <div class="field">
+            <label for="p-topic">What should your poem be about?</label>
+            <input id="p-topic" name="topic" type="text" required data-msg-required="Please tell me what the poem should be about." aria-describedby="e-p-topic">
+            <p class="field__err" id="e-p-topic" hidden></p>
+          </div>
+          <div class="field">
+            <label for="p-mood">Preferred mood <span class="field__opt">(optional)</span></label>
+            <select id="p-mood" name="mood">
+              <option value="">No preference</option>
+              <option>Romantic</option>
+              <option>Melancholic</option>
+              <option>Hopeful</option>
+              <option>Nostalgic</option>
+              <option>Peaceful</option>
+              <option>Heartfelt</option>
+              <option>Philosophical</option>
+              <option>Something unexpected</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="p-details">Tell me a little more <span class="field__opt">(optional)</span></label>
+            <textarea id="p-details" name="details" rows="6"></textarea>
+          </div>
+          <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="c-act"><button class="btn btn--gold" type="submit">Request a Personal Poem</button></p>
+          <div class="form-status" id="poemStatus" role="status" aria-live="polite" hidden></div>
+          <noscript><p class="form-status">Sending a request needs JavaScript. Please turn it on.</p></noscript>
+          <!-- EDITABLE COPY -->
+          <p class="poem__note">Every poem begins with a feeling. I can't promise a particular timeline, but I'll read every request with care.</p>
+        </form>
+      </div>
+    </section>
+
+    <!-- 4. SOCIAL PRESENCE: only a link that already exists in the project -->
+    <section class="section" aria-labelledby="social-title">
+      <div class="wrap center">
+        <h2 id="social-title">Find Me Beyond These Pages</h2>
+        <p class="social">
+          <a href="https://www.instagram.com/divzz.says__/" target="_blank" rel="noopener noreferrer"><span class="social__label">Instagram</span><span class="social__handle">@divzz.says__</span><span class="sr-only"> (opens in a new tab)</span></a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (identical to the other pages) -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-mark" aria-hidden="true"></div>
+      <p class="footer-id">Divya Poetry <span>a poet’s journal</span></p>
+      <nav class="footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="poems.html">Poems</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p>© <span id="year">2026</span> Divya. All poems and writing on this site belong to their author.</p>
+    </div>
+  </footer>
+</body>
+</html>

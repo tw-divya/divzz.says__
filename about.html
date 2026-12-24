@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Divya Chawla | Divya Poetry</title>
+  <meta name="description" content="Meet Divya Chawla — poet and writer behind Divya Poetry. Explore her writing journey, Instagram poetry and professional work.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About Divya Chawla | Divya Poetry">
+  <meta property="og:description" content="Meet Divya Chawla — poet and writer behind Divya Poetry. Explore her writing journey, Instagram poetry and professional work.">
+  <meta property="og:site_name" content="Divya Poetry">
+  <link rel="icon" href="data:,">
+
+  <!-- Same pre-paint theme script as the homepage: no flash of the wrong theme. -->
+  <script>
+    (function () {
+      var d = document.documentElement, t = null;
+      d.classList.add('js');
+      try { t = localStorage.getItem('divya-theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') {
+        t = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      d.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/about.css">
+  <!-- script.js (shared): lamp theme switch, mobile menu, film-strip entrance, footer year.
+       about.js: only the About-page extras. -->
+  <script src="js/script.js" defer></script>
+  <script src="js/about.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- HEADER AND NAVIGATION (identical to the homepage) -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">
+        <span class="brand__name">Divya Poetry</span>
+        <span class="brand__sub">a poet’s journal</span>
+      </a>
+
+      <div class="header-tools">
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-controls="siteNav" aria-expanded="false" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+
+        <button class="lamp" id="themeToggle" type="button" role="switch" aria-checked="false" aria-label="Dark mode" title="Click the lamp to switch between light and dark">
+          <span class="lamp__halo" aria-hidden="true"></span>
+          <svg viewBox="0 0 40 58" aria-hidden="true" focusable="false">
+            <path class="lamp__metal" d="M20 0v9"/>
+            <path class="lamp__metal lamp__fill" d="M11 15 20 8l9 7z"/>
+            <rect class="lamp__glass" x="11" y="15" width="18" height="26" rx="3"/>
+            <path class="lamp__metal" d="M20 15v26M11 28h18"/>
+            <ellipse class="lamp__flame" cx="20" cy="29" rx="4.5" ry="7.5"/>
+            <path class="lamp__metal lamp__fill" d="M9 41h22l-3 6H12z"/>
+            <path class="lamp__metal lamp__fill" d="M17 47h6v8h-6z"/>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="site-nav" id="siteNav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="poems.html">Poems</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- 1. HERO: WHO AM I? -->
+    <section class="hero" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="hero__card">
+          <p class="hero__byline">Divya Chawla · poet and writer</p>
+          <h1 id="about-title">Who Am I?</h1>
+          <div class="orn" aria-hidden="true"><i></i></div>
+          <!-- EDITABLE COPY: replace these two lines with Divya's own words whenever you like. -->
+          <div class="hero__intro">
+            <p class="lede reveal">Some feelings are difficult to explain. I find my words in poetry.</p>
+            <p class="reveal" style="--d:0.25s">Welcome to my little corner of the world, where thoughts become words and words find a place to belong.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. THE AUTHOR IN A VINTAGE FILM STRIP -->
+    <section class="section" aria-labelledby="portrait-title">
+      <div class="wrap about-intro">
+        <div class="about-film">
+          <figure class="film" id="film">
+            <div class="film__track">
+              <div class="film__frame film__frame--blank" aria-hidden="true"></div>
+              <div class="film__frame film__frame--photo frame" data-missing="Add your photo as assets/author-photo.png">
+                <img src="assets/author-photo.png" width="433" height="577" alt="Divya Chawla, resting a hand on her head and holding a white rose">
+              </div>
+              <div class="film__frame film__frame--blank" aria-hidden="true"></div>
+            </div>
+            <figcaption lang="hi">दिव्या चावला</figcaption>
+          </figure>
+        </div>
+
+        <div class="about-intro__text reveal">
+          <p class="kicker">the poet behind the journal</p>
+          <h2 id="portrait-title">Divya Chawla</h2>
+          <p class="role">Poet and writer</p>
+          <!-- EDITABLE COPY: placeholder until Divya supplies a few lines about her writing journey. -->
+          <p>After all, the joy is in being.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. A LINE THAT DEFINES A THOUGHT -->
+    <section class="section" aria-labelledby="line-title">
+      <div class="wrap center">
+        <h2 id="line-title">A line that defines a thought</h2>
+        <figure class="letter letter--about reveal">
+          <blockquote lang="hi">
+            <p>रहा नहीं कोई हिस्सा अँधेरे का,<br>जब अँधेरे को स्वीकार किया।</p>
+          </blockquote>
+          <figcaption lang="hi">— दिव्या चावला</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4. INSTAGRAM: A GROWING ARCHIVE -->
+    <section class="section" aria-labelledby="insta-title">
+      <div class="wrap">
+        <h2 id="insta-title" class="center">A Little World of Words — Instagram</h2>
+
+        <div class="board reveal" id="board">
+          <div class="board__head">
+            <div>
+              <p class="board__label">
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l1.5-2h7L17 8h3v11H4zM12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg>
+                Instagram archive
+              </p>
+              <p class="board__handle">@divzz.says__</p>
+            </div>
+          </div>
+
+          <!-- EASY TO UPDATE: change the number inside data-count and the visible text together. -->
+          <dl class="board__totals">
+            <div>
+              <dt>Followers</dt>
+              <dd><span class="num" data-count="448">448</span></dd>
+            </div>
+            <div>
+              <dt>Published posts</dt>
+              <dd><span class="num" data-count="82">82</span></dd>
+            </div>
+          </dl>
+
+          <h3 class="board__sub">Selected content views</h3>
+          <ol class="views">
+            <li><span class="view__no">No. 01</span><span class="view__num"><span class="num" data-count="2.2" data-decimals="1" data-suffix="K">2.2K</span></span><span class="view__label">content views</span></li>
+            <li><span class="view__no">No. 02</span><span class="view__num"><span class="num" data-count="1.7" data-decimals="1" data-suffix="K">1.7K</span></span><span class="view__label">content views</span></li>
+            <li><span class="view__no">No. 03</span><span class="view__num"><span class="num" data-count="1.6" data-decimals="1" data-suffix="K">1.6K</span></span><span class="view__label">content views</span></li>
+            <li><span class="view__no">No. 04</span><span class="view__num"><span class="num" data-count="521">521</span></span><span class="view__label">content views</span></li>
+            <li><span class="view__no">No. 05</span><span class="view__num"><span class="num" data-count="130">130</span></span><span class="view__label">content views</span></li>
+            <li><span class="view__no">No. 06</span><span class="view__num"><span class="num" data-count="115">115</span></span><span class="view__label">content views</span></li>
+            <li><span class="view__no">No. 07</span><span class="view__num"><span class="num" data-count="96">96</span></span><span class="view__label">content views</span></li>
+            <li><span class="view__no">No. 08</span><span class="view__num"><span class="num" data-count="94">94</span></span><span class="view__label">content views</span></li>
+          </ol>
+
+          <p class="board__note">Instagram snapshot — figures from the supplied account screenshots.</p>
+          <p class="board__cta"><a class="btn" href="https://www.instagram.com/divzz.says__/" target="_blank" rel="noopener noreferrer">Visit the Instagram Journal<span class="sr-only"> (opens in a new tab)</span></a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. BEYOND POETRY: GEARSHIFTMEDIA -->
+    <section class="section" aria-labelledby="work-title">
+      <div class="wrap">
+        <h2 id="work-title" class="center">Beyond Poetry — My Work as a Writer</h2>
+
+        <article class="dossier reveal">
+          <p class="dossier__label">Professional Experience</p>
+          <div class="dossier__body">
+            <div class="logo-frame frame" data-missing="Add the logo as assets/gearshiftmedia-logo.png">
+              <img src="assets/gearshiftmedia-logo.png" width="333" height="334" alt="Gearshift Media logo">
+            </div>
+            <div class="dossier__text">
+              <h3>Director at Gearshift Media</h3>
+              <p>Passionate about technology, innovation, and entrepreneurship. Building digital solutions across web development, IT infrastructure, cloud services, digital marketing, and media production.</p>
+              <p>Bridging technology, creativity, and business.</p>
+              <p>Open to networking, collaborations, and new opportunities.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 6. CLOSING: AN INVITATION -->
+    <section class="section cta closing" aria-labelledby="closing-title">
+      <div class="wrap">
+        <h2 id="closing-title">Every word has a story.</h2>
+        <p>Thank you for being here. If something I have written made you pause, feel, remember or smile, I would love to hear from you.</p>
+        <p class="closing__links">
+          <a class="btn btn--gold" href="poems.html">Read Poems</a>
+          <a class="btn btn--gold" href="books.html">Explore the Book</a>
+          <a class="btn btn--gold" href="contact.html">Write to Me</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER (identical to the homepage) -->
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-mark" aria-hidden="true"></div>
+      <p class="footer-id">Divya Poetry <span>a poet’s journal</span></p>
+      <nav class="footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="poems.html">Poems</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p>© <span id="year">2026</span> Divya. All poems and writing on this site belong to their author.</p>
+    </div>
+  </footer>
+</body>
+</html>
